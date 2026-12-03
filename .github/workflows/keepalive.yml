@@ -1,7 +1,7 @@
 name: keep-database-awake
 on:
   schedule:
-    - cron: '17 6 * * 1,4'
+    - cron: '17 6 * * *'
   workflow_dispatch:
 permissions: {}
 jobs:
